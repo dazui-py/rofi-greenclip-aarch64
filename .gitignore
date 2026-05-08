@@ -1,0 +1,6 @@
+*.pkg.tar.*
+*.pkg.tar.*.sig
+*.pkg.tar.*.sha256
+src/
+pkg/
+greenclip/
